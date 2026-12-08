@@ -7,7 +7,7 @@
 
 (function () {
 
-  const WHATSAPP_NUMBER = '5541987905344'; // substitua pelo número real (com DDI+DDD)
+  const WHATSAPP_NUMBER = '5541984587786'; // substitua pelo número real (com DDI+DDD)
   const DEFAULT_MESSAGE = 'Olá! Vim pelo site da Sceve Engenharia e gostaria de obter mais informações.';
 
   /* Gera URL do WhatsApp com mensagem contextual */

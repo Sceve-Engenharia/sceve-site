@@ -35,7 +35,7 @@ Aqui, o texto visível é só `Solicite uma proposta` — tudo que está entre `
 
 ### Exemplos comuns
 
-**Trocar o telefone/WhatsApp:** o número `(41) 98790-5344` (e o link `wa.me/5541987905344`) aparece em **praticamente todas as páginas** — no cabeçalho, no rodapé, nos botões de WhatsApp e no formulário. Não existe um lugar único para trocar de uma vez. No VS Code, use **"Localizar em Arquivos"** (`Ctrl+Shift+F`), procure por `5541987905344` e `98790-5344`, e troque um por um — o editor mostra todos os arquivos onde aparece. **Esse é o tipo de alteração que vale pedir ajuda de um desenvolvedor**, porque é fácil esquecer um arquivo.
+**Trocar o telefone/WhatsApp:** o número `(41) 98458-7786` (e o link `wa.me/5541984587786`) aparece em **praticamente todas as páginas** — no cabeçalho, no rodapé, nos botões de WhatsApp e no formulário. Não existe um lugar único para trocar de uma vez. No VS Code, use **"Localizar em Arquivos"** (`Ctrl+Shift+F`), procure por `5541984587786` e `98458-7786`, e troque um por um — o editor mostra todos os arquivos onde aparece. **Esse é o tipo de alteração que vale pedir ajuda de um desenvolvedor**, porque é fácil esquecer um arquivo.
 
 **Trocar o endereço:** aparece em `pages/contato.html` (card "Endereço" e o link do mapa) e nos dados estruturados (`Schema.org`) de `index.html` e `pages/contato.html`. Procure por `Gabriel Ribeiro` nesses três arquivos.
 
