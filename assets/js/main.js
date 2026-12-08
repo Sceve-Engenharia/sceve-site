@@ -301,3 +301,63 @@ document.addEventListener('component:loaded', () => {
   initFooter();
   initCookieBanner();
 });
+
+// Google Analytics - SCEVE Engenharia
+function iniciarAnalytics() {
+  if (window.sceveAnalyticsAtivo) return;
+
+  if (localStorage.getItem('sceve_cookie_consent') !== 'all') return;
+
+  window.sceveAnalyticsAtivo = true;
+  window.dataLayer = window.dataLayer || [];
+
+  window.gtag = function () {
+    window.dataLayer.push(arguments);
+  };
+
+  const script = document.createElement('script');
+  script.async = true;
+  script.src = 'https://www.googletagmanager.com/gtag/js?id=G-60YST6W6BX';
+  document.head.appendChild(script);
+
+  window.gtag('js', new Date());
+  window.gtag('config', 'G-60YST6W6BX');
+}
+
+document.addEventListener('DOMContentLoaded', iniciarAnalytics);
+
+document.addEventListener('click', function (event) {
+  if (event.target.closest('#cookie-accept')) {
+    iniciarAnalytics();
+  }
+});
+// Gerenciamento de cookies - SCEVE
+document.addEventListener('click', function (event) {
+  if (event.target.closest('[data-manage-cookies]')) {
+    const banner = document.getElementById('cookie-banner');
+    if (banner) {
+      banner.classList.add('is-visible');
+    }
+  }
+});
+// Retirada do consentimento - Google Analytics
+document.addEventListener('click', function (event) {
+  if (event.target.closest('#cookie-decline')) {
+    window['ga-disable-G-60YST6W6BX'] = true;
+
+    document.cookie.split(';').forEach(function (cookie) {
+      const nome = cookie.split('=')[0].trim();
+
+      if (nome === '_ga' || nome.startsWith('_ga_')) {
+        ['', 'sceveengseg.com.br', '.sceveengseg.com.br',
+          location.hostname].forEach(function (dominio) {
+          document.cookie = nome +
+            '=; Max-Age=0; path=/' +
+            (dominio ? '; domain=' + dominio : '');
+        });
+      }
+    });
+
+    location.reload();
+  }
+});
