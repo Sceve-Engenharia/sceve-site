@@ -63,6 +63,17 @@
     .value-item__desc { font-size: var(--font-size-xs); color: var(--color-text-muted); margin: 0; }
     @media (max-width: 1024px) { .mvv-grid { grid-template-columns: 1fr; } .team-grid { grid-template-columns: repeat(2, 1fr); } .values-list { grid-template-columns: 1fr; } }
     @media (max-width: 640px) { .team-grid { grid-template-columns: 1fr 1fr; } }
+    .section.metodo {background:#fff;color:#102c40}
+    .metodo .dupla {display:grid;grid-template-columns:1fr 1fr;gap:clamp(32px,5vw,84px);align-items:start}
+    .metodo h2 {font-size:clamp(1.8rem,3vw,2.55rem);line-height:1.15;color:#102c40;margin:12px 0 22px;letter-spacing:-.03em}
+    .metodo p {color:#344e60;line-height:1.65;font-size:1rem}
+    .metodo .section-label,.metodo .timeline-item__year {color:#994200}
+    .metodo .timeline-item__title {color:#102c40;font-size:1.12rem}
+    .metodo .timeline {gap:22px;padding-left:40px;margin:0}
+    .metodo .timeline-item__dot {left:-40px}
+    .metodo img {display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:cover;border-radius:14px;margin:24px 0 18px}
+    .metodo a {color:#12364c;font-weight:700;text-decoration:underline;text-underline-offset:5px}
+    @media(max-width:850px){.metodo .dupla {grid-template-columns:100%}}
   </style>
 </head>
 <body class="page-sobre">
@@ -140,53 +151,54 @@
         </nav>
         <span class="page-hero__label">Quem somos</span>
         <h1 class="page-hero__title">Responsabilidade técnica e experiência industrial</h1>
-        <p class="page-hero__desc">Segurança que entende de máquinas. Engenharia que entende da indústria. Engenharia especializada em NR-12, segurança de máquinas e gerenciamento de riscos ocupacionais.</p>
+        <p class="page-hero__desc">A SCEVE atua em segurança de máquinas, adequação à NR-12 e gestão de riscos ocupacionais. Contamos com parceiros habilitados para serviços complementares de saúde ocupacional, meio ambiente e perícias.</p>
       </div>
     </section>
 
-    <!-- HISTÓRIA -->
-    <section class="section">
-      <div class="container">
-        <div style="display:grid;grid-template-columns:1fr 1fr;gap:var(--space-16);align-items:start">
-          <div>
-            <span class="section-label">Nossa proposta</span>
-            <h2 class="section-title">Engenharia que conhece o chão de fábrica</h2>
-            <p style="color:var(--color-text-secondary);line-height:1.8;margin-bottom:1.5rem">
-              A SCEVE une conhecimentos de Engenharia de Segurança do Trabalho à experiência prática no ambiente industrial, oferecendo soluções que consideram não apenas os requisitos normativos, mas também a realidade das máquinas, da manutenção e dos processos produtivos.
-            </p>
-            <p style="color:var(--color-text-secondary);line-height:1.8;margin-bottom:1.5rem">
-              Fundada pelo Eng. Leonel Ceve, a SCEVE nasceu da percepção de que muitas empresas recebiam soluções genéricas de segurança, desconectadas da operação real. A vivência em manutenção e máquinas permite propor medidas de proteção que funcionam na prática — sem travar a produção.
-            </p>
-            <p style="color:var(--color-text-secondary);line-height:1.8">
-              Nossa especialidade é a NR-12, a segurança de máquinas e o gerenciamento de riscos ocupacionais. Serviços complementares — como saúde ocupacional, meio ambiente e perícias — são executados com apoio de profissionais parceiros habilitados, sempre sob coordenação técnica direta.
-            </p>
-          </div>
-          <div>
-            <div class="timeline">
-              <div class="timeline-item">
-                <div class="timeline-item__dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
-                <div class="timeline-item__year">Etapa 1</div>
-                <h3 class="timeline-item__title">Entender a operação</h3>
-                <p class="timeline-item__desc">Visita técnica para conhecer as máquinas, os processos e a rotina de produção e manutenção da sua empresa.</p>
-              </div>
-              <div class="timeline-item">
-                <div class="timeline-item__dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
-                <div class="timeline-item__year">Etapa 2</div>
-                <h3 class="timeline-item__title">Avaliar os riscos</h3>
-                <p class="timeline-item__desc">Apreciação de riscos conforme a NR-12 e as normas técnicas aplicáveis, com priorização técnica das ações.</p>
-              </div>
-              <div class="timeline-item">
-                <div class="timeline-item__dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
-                <div class="timeline-item__year">Etapa 3</div>
-                <h3 class="timeline-item__title">Projetar a solução</h3>
-                <p class="timeline-item__desc">Medidas de proteção e adequações viáveis para a realidade da empresa, considerando engenharia, segurança e operação.</p>
-              </div>
-              <div class="timeline-item">
-                <div class="timeline-item__dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
-                <div class="timeline-item__year">Etapa 4</div>
-                <h3 class="timeline-item__title">Formalizar com laudo e ART</h3>
-                <p class="timeline-item__desc">Documentação técnica completa com Anotação de Responsabilidade Técnica, garantindo a conformidade legal.</p>
-              </div>
+    <!-- Proposta e método de trabalho -->
+    <section class="section metodo" aria-labelledby="proposta">
+      <div class="container dupla">
+        <div>
+          <span class="section-label">Nossa proposta</span>
+          <h2 id="proposta">A segurança começa por entender a máquina em uso</h2>
+          <p>Uma mesma máquina pode apresentar riscos diferentes durante a produção, a limpeza e a troca de ferramentas. Por isso, ouvimos quem opera e quem faz a manutenção antes de propor mudanças.</p>
+          <p>Leonel Ceve fundou a SCEVE com base na experiência em manutenção industrial. Nosso trabalho ajuda sua equipe a decidir quais riscos tratar primeiro e como planejar as adequações à NR-12.</p>
+          <img src="../assets/img/blog/nr12-maquinas.jpg" alt="Braços robóticos em uma linha de produção industrial" width="1600" height="1067" loading="lazy">
+          <a href="servicos/nr12.html">Conheça o serviço de adequação à NR-12 →</a>
+        </div>
+        <div>
+          <span class="section-label">Como trabalhamos</span>
+          <h2>Da visita técnica à verificação</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <div class="timeline-item__dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div class="timeline-item__year">Etapa 1</div>
+              <h3 class="timeline-item__title">Conhecer a operação</h3>
+              <p class="timeline-item__desc">Visitamos a fábrica e acompanhamos com a equipe as tarefas de operação, ajuste e manutenção.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-item__dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div class="timeline-item__year">Etapa 2</div>
+              <h3 class="timeline-item__title">Identificar e priorizar os riscos</h3>
+              <p class="timeline-item__desc">Na apreciação de riscos, identificamos os perigos de cada tarefa e indicamos quais ações têm prioridade.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-item__dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div class="timeline-item__year">Etapa 3</div>
+              <h3 class="timeline-item__title">Definir as medidas de proteção</h3>
+              <p class="timeline-item__desc">Propomos medidas para cada risco e discutimos com a equipe como elas afetam o acesso à máquina e a rotina de trabalho.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-item__dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div class="timeline-item__year">Etapa 4</div>
+              <h3 class="timeline-item__title">Documentar as decisões</h3>
+              <p class="timeline-item__desc">Registramos as recomendações e os critérios técnicos. A proposta especifica os documentos previstos, como laudo e ART, conforme o serviço.</p>
+            </div>
+            <div class="timeline-item">
+              <div class="timeline-item__dot"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3"><polyline points="20 6 9 17 4 12"/></svg></div>
+              <div class="timeline-item__year">Etapa 5</div>
+              <h3 class="timeline-item__title">Verificar as adequações</h3>
+              <p class="timeline-item__desc">Quando o acompanhamento faz parte do contrato, verificamos as medidas implantadas e registramos as pendências para a equipe responsável.</p>
             </div>
           </div>
         </div>
