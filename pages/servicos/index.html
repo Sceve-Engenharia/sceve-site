@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Serviços de SST | Sceve Engenharia — NR12, PCMSO, PGR, Laudos e Treinamentos</title>
+  <title>Engenharia industrial | NR-10, NR-12 e avaliações | SCEVE</title>
   <link rel="icon" type="image/png" href="../../assets/img/favicon.png">
   <link rel="icon" href="../../assets/img/favicon.ico" sizes="any">
   <link rel="icon" type="image/png" sizes="32x32" href="../../assets/img/favicon-32x32.png">
@@ -29,7 +29,33 @@
   <link rel="stylesheet" href="../../assets/css/footer.min.css">
   <link rel="stylesheet" href="../../assets/css/servicos.min.css">
   <link rel="stylesheet" href="../../assets/css/responsive.min.css">
-</head>
+<style>
+#oferta{background:#fff;color:#102e44}
+#oferta .page-hero{padding-bottom:100px;background:#102e44}
+#oferta .page-hero__title{font-size:clamp(1.95rem,4vw,3.3rem);color:white;line-height:1.12}
+#oferta .page-hero__desc{color:#e4eff7;margin-bottom:0}
+.vitrine{max-width:1192px;margin:auto;padding:clamp(24px,4vw,56px) clamp(16px,3vw,36px)}
+.grade{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.ficha{display:flex;flex-direction:column;border-radius:16px;overflow:hidden;border:1px solid #d7e2ea;background:white}
+.ficha img{width:100%;aspect-ratio:2.12;object-fit:cover;display:block}
+.ficha>div{padding:20px 22px 14px;display:flex;flex-direction:column;flex:1}
+#oferta h2{color:#102e44;line-height:1.25;font-size:1.22rem;margin:0 0 9px;letter-spacing:-.025em}
+#oferta .vitrine p{color:#425869;font-size:1rem;line-height:1.5;margin:0 0 10px}
+.ficha summary{cursor:pointer;list-style:none;padding:11px 0;color:#124d70;font-weight:700;min-height:46px}
+.ficha summary::-webkit-details-marker{display:none}
+.ficha summary:after{content:"＋";color:#a64800;margin-left:9px}
+.ficha details[open] summary:after{content:"−"}
+.ficha details{margin-top:auto}
+.ficha a,.extras a{color:#154967;text-decoration:underline;text-underline-offset:4px;display:inline-block;padding:10px 0;font-weight:600}
+#oferta :focus-visible{outline:3px solid #e27d22;outline-offset:2px}
+.extras{margin-top:40px;border-top:1px solid #d7e2ea;padding-top:28px}
+.extras nav{display:flex;gap:4px 26px;flex-wrap:wrap}
+.fim{background:#102e44;text-align:center;padding:46px 20px 85px}
+#oferta .fim h2{font-size:clamp(1.5rem,3vw,2rem);color:white;margin-bottom:20px}
+.fim a{display:inline-block;background:#ffa447;color:#102e44;font-weight:700;border-radius:9px;padding:14px 24px}
+@media(max-width:1040px){.grade{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
+@media(max-width:680px){.grade{grid-template-columns:100%}.extras nav{display:grid}.ficha>div{padding:18px 18px 10px}}
+</style></head>
 <body class="page-servicos">
 
   <header class="site-header site-header--solid" id="site-header" role="banner">
@@ -63,141 +89,30 @@
     <div class="header__mobile-menu" id="mobile-menu" aria-hidden="true"><nav class="mobile-nav"><a href="../../index.html" class="mobile-nav__link">Início</a><button class="mobile-nav__link mobile-nav__link--active" id="mobile-servicos-toggle" aria-expanded="false">Serviços<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mobile-nav__sub" id="mobile-servicos-sub"><a href="index.html" class="mobile-nav__sub-link">Todos os Serviços</a><a href="nr12.html" class="mobile-nav__sub-link">Adequação NR12</a><a href="saude-ocupacional.html" class="mobile-nav__sub-link">Saúde Ocupacional</a><a href="meio-ambiente.html" class="mobile-nav__sub-link">Meio Ambiente</a><a href="pgr.html" class="mobile-nav__sub-link">PGR</a><a href="laudos-pericias.html" class="mobile-nav__sub-link">Laudos e Perícias</a></div><a href="../sobre.html" class="mobile-nav__link">Sobre</a><a href="../blog/index.html" class="mobile-nav__link">Blog</a><button class="mobile-nav__link" id="mobile-treinamentos-toggle" aria-expanded="false">Treinamentos<svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="6 9 12 15 18 9"/></svg></button><div class="mobile-nav__sub" id="mobile-treinamentos-sub"><a href="../treinamentos/index.html" class="mobile-nav__sub-link">Catálogo de Treinamentos</a></div><a href="../contato.html" class="mobile-nav__link">Contato</a></nav><div class="mobile-nav__actions"><a href="../contato.html" class="btn btn--primary">Solicitar Orçamento</a></div></div>
   </header>
 
-  <main>
-    <section class="page-hero">
-      <div class="container">
-        <nav class="breadcrumb" aria-label="Navegação estrutural"><a href="../../index.html">Início</a><span class="breadcrumb-sep">›</span><span aria-current="page">Serviços</span></nav>
-        <span class="page-hero__label">Soluções SST</span>
-        <h1 class="page-hero__title">Engenharia especializada em NR-12 e Segurança de Máquinas</h1>
-        <p class="page-hero__desc">Da análise técnica ao laudo final com ART. Nossa especialidade é a NR-12, a segurança de máquinas e o gerenciamento de riscos industriais; os demais serviços de SST são soluções complementares, executadas com apoio de parceiros habilitados.</p>
-      </div>
-    </section>
-
-    <!-- Overview Cards -->
-    <section class="section">
-      <div class="container">
-        <div class="section-header section-header--center">
-          <span class="section-label">Portfólio completo</span>
-          <h2 class="section-title">Tudo que sua empresa precisa em SST</h2>
-          <p class="section-subtitle">Nossa especialidade é a NR-12, a segurança de máquinas e o gerenciamento de riscos industriais. Os demais serviços abaixo são soluções complementares.</p>
-        </div>
-        <div class="services-overview-grid">
-
-          <a href="nr12.html" class="service-overview-card">
-            <div class="service-overview-card__photo">
-              <img src="../../assets/img/blog/nr12-maquinas.jpg" alt="Braços robóticos em linha de produção industrial" loading="lazy">
-            </div>
-            <div class="service-overview-card__body">
-              <h3 class="service-overview-card__title">Segurança de Máquinas (NR-12)</h3>
-              <p class="service-overview-card__desc">Apreciação de riscos, projetos de proteção e laudo de conformidade para máquinas e equipamentos industriais conforme a NR12 do MTE.</p>
-              <span class="service-overview-card__cta">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></span>
-            </div>
-          </a>
-
-          <a href="saude-ocupacional.html" class="service-overview-card">
-            <div class="service-overview-card__photo">
-              <img src="../../assets/img/blog/pcmso-saude-ocupacional.jpg" alt="Profissional de saúde com estetoscópio" loading="lazy">
-            </div>
-            <div class="service-overview-card__body">
-              <h3 class="service-overview-card__title">Saúde Ocupacional (PCMSO)</h3>
-              <p class="service-overview-card__desc">Elaboração e gestão do PCMSO, coordenação de exames médicos ocupacionais e programas de promoção da saúde no trabalho.</p>
-              <span class="service-overview-card__cta">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></span>
-            </div>
-          </a>
-
-          <a href="meio-ambiente.html" class="service-overview-card">
-            <div class="service-overview-card__photo">
-              <img src="../../assets/img/blog/licenciamento-ambiental.jpg" alt="Instalação industrial em área verde" loading="lazy">
-            </div>
-            <div class="service-overview-card__body">
-              <h3 class="service-overview-card__title">Gestão Ambiental</h3>
-              <p class="service-overview-card__desc">Licenciamento ambiental, gestão de resíduos (PGRSS), laudos de conformidade e assessoria completa para adequação à legislação ambiental.</p>
-              <span class="service-overview-card__cta">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></span>
-            </div>
-          </a>
-
-          <a href="pgr.html" class="service-overview-card">
-            <div class="service-overview-card__photo">
-              <img src="../../assets/img/blog/pgr-gerenciamento-riscos.jpg" alt="Equipe técnica planejando gerenciamento de riscos" loading="lazy">
-            </div>
-            <div class="service-overview-card__body">
-              <h3 class="service-overview-card__title">PGR e Gerenciamento de Riscos Ocupacionais — NR-01</h3>
-              <p class="service-overview-card__desc">Elaboração do Programa de Gerenciamento de Riscos com inventário de riscos, plano de ação e integração completa ao eSocial SST.</p>
-              <span class="service-overview-card__cta">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></span>
-            </div>
-          </a>
-
-          <a href="laudos-pericias.html" class="service-overview-card">
-            <div class="service-overview-card__photo">
-              <img src="../../assets/img/blog/esocial-documentos.jpg" alt="Documentos técnicos organizados" loading="lazy">
-            </div>
-            <div class="service-overview-card__body">
-              <h3 class="service-overview-card__title">Laudos e Perícias Técnicas</h3>
-              <p class="service-overview-card__desc">Laudos de insalubridade, periculosidade, LTCAT e laudos periciais para fins judiciais e administrativos, todos com emissão de ART.</p>
-              <span class="service-overview-card__cta">Saiba mais <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></span>
-            </div>
-          </a>
-
-          <a href="../treinamentos/index.html" class="service-overview-card">
-            <div class="service-overview-card__photo">
-              <img src="../../assets/img/blog/nr35-trabalho-altura.jpg" alt="Trabalhador com equipamento de segurança em altura" loading="lazy">
-            </div>
-            <div class="service-overview-card__body">
-              <h3 class="service-overview-card__title">Treinamentos SST</h3>
-              <p class="service-overview-card__desc">Programas de capacitação presencial e EAD para todas as Normas Regulamentadoras, com controle de presença e certificação.</p>
-              <span class="service-overview-card__cta">Ver catálogo <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="9 18 15 12 9 6"/></svg></span>
-            </div>
-          </a>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Processo -->
-    <section class="process-section">
-      <div class="container">
-        <div class="section-header section-header--center">
-          <span class="section-label">Como funciona</span>
-          <h2 class="section-title">Nosso processo de atendimento</h2>
-          <p class="section-subtitle">Do contato inicial ao laudo final, cada etapa é conduzida por especialistas com foco na sua realidade operacional.</p>
-        </div>
-        <div class="process-steps">
-          <div class="process-step">
-            <div class="process-step__num">1</div>
-            <h3 class="process-step__title">Diagnóstico inicial</h3>
-            <p class="process-step__desc">Levantamento inicial da situação da sua empresa, identificação de riscos e não conformidades.</p>
-          </div>
-          <div class="process-step">
-            <div class="process-step__num">2</div>
-            <h3 class="process-step__title">Proposta personalizada</h3>
-            <p class="process-step__desc">Elaboramos uma proposta técnica e comercial adaptada à realidade do seu negócio, com escopo detalhado.</p>
-          </div>
-          <div class="process-step">
-            <div class="process-step__num">3</div>
-            <h3 class="process-step__title">Execução técnica</h3>
-            <p class="process-step__desc">Execução dos serviços contratados com rigor técnico e dentro do prazo acordado.</p>
-          </div>
-          <div class="process-step">
-            <div class="process-step__num">4</div>
-            <h3 class="process-step__title">Laudo + suporte contínuo</h3>
-            <p class="process-step__desc">Entrega da documentação com ART e acompanhamento pós-serviço para garantir a conformidade da sua empresa.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- CTA -->
-    <section class="cta-banner">
-      <div class="container">
-        <h2 class="cta-banner__title">Qual serviço sua empresa precisa?</h2>
-        <p class="cta-banner__text">Faremos um diagnóstico técnico e indicaremos a melhor solução para a sua realidade. Atendimento em Curitiba e região.</p>
-        <div class="cta-banner__actions">
-          <a href="../contato.html" class="btn btn--primary btn--lg">Solicitar Diagnóstico</a>
-          <a href="https://wa.me/5541984587786?text=Ol%C3%A1!%20Gostaria%20de%20conhecer%20os%20servi%C3%A7os%20da%20Sceve%20Engenharia." class="btn btn--outline-white btn--lg" target="_blank" rel="noopener">WhatsApp</a>
-        </div>
-      </div>
-    </section>
-  </main>
+  <main id="oferta">
+<section class="page-hero"><div class="container">
+<nav class="breadcrumb" aria-label="Navegação"><a href="../../index.html">Início</a> › Serviços</nav>
+<span class="page-hero__label">Serviços da SCEVE</span>
+<h1 class="page-hero__title">Engenharia de segurança industrial</h1>
+<p class="page-hero__desc">Da avaliação de uma máquina à capacitação da equipe, escolha o serviço de que sua indústria precisa.</p>
+</div></section>
+<section class="vitrine" aria-label="Serviços principais"><div class="grade">
+<article class="ficha"><img src="../../assets/img/blog/nr12-maquinas.jpg" alt="" loading="lazy" style="object-position:50% 38%"><div><h2>Adequação NR-12</h2><p>Identifique as mudanças necessárias para proteger máquinas e equipamentos.</p>
+<details name="servico"><summary aria-label="Saiba mais sobre Adequação NR-12">Saiba mais</summary><p>Analisamos como a equipe opera, limpa e mantém a máquina. A proposta define as etapas de avaliação, projeto e acompanhamento.</p><a href="nr12.html">Ver serviço de NR-12 →</a></details></div></article>
+<article class="ficha"><img src="inspecao-nr10.png" alt="" loading="lazy" style="object-position:50% 38%"><div><h2>Segurança elétrica NR-10</h2><p>Avalie as condições de segurança das instalações e dos serviços elétricos.</p>
+<details name="servico"><summary aria-label="Saiba mais sobre Segurança elétrica NR-10">Saiba mais</summary><p>Definimos com a equipe quais instalações e documentos avaliar. A proposta especifica o escopo e os profissionais habilitados envolvidos.</p></details></div></article>
+<article class="ficha"><img src="../../assets/img/blog/pgr-gerenciamento-riscos.jpg" alt="" loading="lazy" style="object-position:50% 38%"><div><h2>Apreciação de riscos</h2><p>Descubra quais riscos da máquina precisam de atenção primeiro.</p>
+<details name="servico"><summary aria-label="Saiba mais sobre Apreciação de riscos">Saiba mais</summary><p>Mapeamos os perigos de cada tarefa, avaliamos os riscos e indicamos medidas de redução por ordem de prioridade.</p></details></div></article>
+<article class="ficha"><img src="../../assets/img/blog/banner-sceve.png" alt="" loading="lazy" style="object-position:85% 35%"><div><h2>Avaliação de terceira parte</h2><p>Confira uma entrega de fornecedor antes de decidir sobre o aceite.</p>
+<details name="servico"><summary aria-label="Saiba mais sobre Avaliação de terceira parte">Saiba mais</summary><p>Comparamos as evidências com os critérios acordados. Antes da contratação, verificamos se há conflitos de interesse.</p><a href="avaliacao-terceira-parte.html">Conhecer a avaliação →</a></details></div></article>
+<article class="ficha"><img src="../../assets/img/blog/esocial-documentos.jpg" alt="" loading="lazy" style="object-position:50% 38%"><div><h2>Laudos técnicos de adequação</h2><p>Registre as adequações realizadas e as pendências da máquina.</p>
+<details name="servico"><summary aria-label="Saiba mais sobre Laudos técnicos de adequação">Saiba mais</summary><p>O laudo identifica o equipamento, os critérios analisados e as evidências disponíveis. O escopo define as verificações e limitações da análise.</p></details></div></article>
+<article class="ficha"><img src="../../assets/img/blog/nr35-trabalho-altura.jpg" alt="" loading="lazy" style="object-position:50% 38%"><div><h2>Palestras e treinamentos</h2><p>Palestras de NR-10 e NR-12 para SIPATs e equipes industriais.</p>
+<details name="servico"><summary aria-label="Saiba mais sobre Palestras e treinamentos">Saiba mais</summary><p>A palestra de NR-10 aborda a percepção de riscos elétricos. A de NR-12 trata da segurança na operação e manutenção de máquinas. Para capacitações específicas, consulte o catálogo de treinamentos.</p><a href="../treinamentos/index.html">Consultar treinamentos →</a></details></div></article>
+</div>
+<div class="extras"><h2>Serviços complementares</h2><p>Conforme o projeto, contamos com parceiros habilitados.</p>
+<nav aria-label="Serviços complementares"><a href="saude-ocupacional.html">Saúde ocupacional</a><a href="meio-ambiente.html">Gestão ambiental</a><a href="pgr.html">PGR e gestão de riscos</a><a href="laudos-pericias.html">Laudos e perícias</a></nav></div></section>
+<section class="fim"><h2>Qual é a necessidade da sua indústria?</h2><a href="https://wa.me/5541984587786?text=Ol%C3%A1%2C%20SCEVE%21%20Quero%20conversar%20sobre%20um%20servi%C3%A7o%20para%20minha%20empresa.">Falar com um engenheiro</a></section></main>
 
   <footer class="site-footer" role="contentinfo">
     <div class="footer__top"><div class="container"><div class="footer__grid">
