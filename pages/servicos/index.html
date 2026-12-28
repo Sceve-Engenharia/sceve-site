@@ -55,7 +55,11 @@
 .fim a{display:inline-block;background:#ffa447;color:#102e44;font-weight:700;border-radius:9px;padding:14px 24px}
 @media(max-width:1040px){.grade{grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}}
 @media(max-width:680px){.grade{grid-template-columns:100%}.extras nav{display:grid}.ficha>div{padding:18px 18px 10px}}
-</style><style>.grade .ficha{scroll-margin-top:110px}.grade .ficha:target{border-color:#c06512;box-shadow:0 0 0 2px #ed8a2c}</style></head>
+</style><style>.grade .ficha{scroll-margin-top:110px}.grade .ficha:target{border-color:#c06512;box-shadow:0 0 0 2px #ed8a2c}</style><style>
+.grade .ficha{position:relative}.grade .direto{margin-top:auto;text-decoration:none;min-height:44px}
+.grade .direto:after{content:"";position:absolute;inset:0}.grade .direto:hover{text-decoration:underline}
+.grade .ficha:focus-within{outline:3px solid #a64b00}
+</style></head>
 <body class="page-servicos">
 
   <header class="site-header site-header--solid" id="site-header" role="banner">
@@ -100,13 +104,13 @@
 <article class="ficha" id="nr12"><img src="../../assets/img/blog/nr12-maquinas.jpg" alt="" loading="lazy" style="object-position:50% 38%"><div><h2>Adequação NR-12</h2><p>Identifique as mudanças necessárias para proteger máquinas e equipamentos.</p>
 <details name="servico"><summary aria-label="Saiba mais sobre Adequação NR-12">Saiba mais</summary><p>Analisamos como a equipe opera, limpa e mantém a máquina. A proposta define as etapas de avaliação, projeto e acompanhamento.</p><a href="nr12.html">Ver serviço de NR-12 →</a></details></div></article>
 <article class="ficha" id="nr10"><img src="inspecao-nr10.png" alt="" loading="lazy" style="object-position:50% 38%"><div><h2>Segurança elétrica NR-10</h2><p>Avalie as condições de segurança das instalações e dos serviços elétricos.</p>
-<details name="servico"><summary aria-label="Saiba mais sobre Segurança elétrica NR-10">Saiba mais</summary><p>Definimos com a equipe quais instalações e documentos avaliar. A proposta especifica o escopo e os profissionais habilitados envolvidos.</p></details></div></article>
+<a class="direto" href="nr10.html" aria-label="Saiba mais sobre Segurança elétrica NR-10">Saiba mais →</a></div></article>
 <article class="ficha" id="riscos"><img src="../../assets/img/blog/pgr-gerenciamento-riscos.jpg" alt="" loading="lazy" style="object-position:50% 38%"><div><h2>Apreciação de riscos</h2><p>Descubra quais riscos da máquina precisam de atenção primeiro.</p>
-<details name="servico"><summary aria-label="Saiba mais sobre Apreciação de riscos">Saiba mais</summary><p>Mapeamos os perigos de cada tarefa, avaliamos os riscos e indicamos medidas de redução por ordem de prioridade.</p></details></div></article>
+<a class="direto" href="apreciacao-de-riscos.html" aria-label="Saiba mais sobre Apreciação de riscos">Saiba mais →</a></div></article>
 <article class="ficha" id="terceira-parte"><img src="../../assets/img/blog/banner-sceve.png" alt="" loading="lazy" style="object-position:85% 35%"><div><h2>Avaliação de terceira parte</h2><p>Confira uma entrega de fornecedor antes de decidir sobre o aceite.</p>
 <details name="servico"><summary aria-label="Saiba mais sobre Avaliação de terceira parte">Saiba mais</summary><p>Comparamos as evidências com os critérios acordados. Antes da contratação, verificamos se há conflitos de interesse.</p><a href="avaliacao-terceira-parte.html">Conhecer a avaliação →</a></details></div></article>
 <article class="ficha" id="laudos"><img src="../../assets/img/blog/esocial-documentos.jpg" alt="" loading="lazy" style="object-position:50% 38%"><div><h2>Laudos técnicos de adequação</h2><p>Registre as adequações realizadas e as pendências da máquina.</p>
-<details name="servico"><summary aria-label="Saiba mais sobre Laudos técnicos de adequação">Saiba mais</summary><p>O laudo identifica o equipamento, os critérios analisados e as evidências disponíveis. O escopo define as verificações e limitações da análise.</p></details></div></article>
+<a class="direto" href="laudos-tecnicos-de-adequacao.html" aria-label="Saiba mais sobre Laudos técnicos de adequação">Saiba mais →</a></div></article>
 <article class="ficha" id="palestras"><img src="../../assets/img/blog/nr35-trabalho-altura.jpg" alt="" loading="lazy" style="object-position:50% 38%"><div><h2>Palestras e treinamentos</h2><p>Palestras de NR-10 e NR-12 para SIPATs e equipes industriais.</p>
 <details name="servico"><summary aria-label="Saiba mais sobre Palestras e treinamentos">Saiba mais</summary><p>A palestra de NR-10 aborda a percepção de riscos elétricos. A de NR-12 trata da segurança na operação e manutenção de máquinas. Para capacitações específicas, consulte o catálogo de treinamentos.</p><a href="../treinamentos/index.html">Consultar treinamentos →</a></details></div></article>
 </div>
@@ -134,7 +138,10 @@
  function openService(){
  const card=document.getElementById(location.hash.slice(1));
  if(!card || !card.matches('.grade .ficha'))return;
- card.querySelector('details').open=true;
+ const link=card.querySelector('a.direto');
+ if(link){location.replace(link.href);return;}
+ const panel=card.querySelector('details');
+ if(panel)panel.open=true;
  card.scrollIntoView({block:'start',behavior:'instant'});
  }
  window.addEventListener('hashchange',openService);
